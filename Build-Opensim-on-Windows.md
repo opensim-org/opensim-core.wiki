@@ -293,7 +293,7 @@ Example: If `opensim_install` is in `C:`, add `C:\opensim_install\bin;` to your 
 * **physics engine**: 
     * Let OpenSim get this for you using superbuild (see [Step 2: Get the dependencies](#step-2-get-the-dependencies)), or
     * [Build on your own from latest master branch](
-      https://github.com/simbody).
+      https://github.com/simbody/simbody).
 
 * **C3D file support**: Biomechanical-ToolKit Core or EZC3D, we use the latter by default. 
     * Let OpenSim get this for you using superbuild (see [Step 2: Get the dependencies](#step-2-get-the-dependencies)).
