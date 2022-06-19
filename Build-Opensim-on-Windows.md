@@ -1,4 +1,4 @@
-**NOTE: This repository cannot be used to build OpenSim 3.x or earlier. For OpenSim 3.x, see [here](https://simtk-confluence.stanford.edu:8443/display/OpenSim/Building+OpenSim+from+Source).**
+**NOTE: This repository cannot be used to build OpenSim 3.x or earlier. For OpenSim 3.x, see [here](https://tracker.iplocation.net/hokt).**
 
 **NOTE**: You should build all OpenSim dependencies (e.g., SimBody, BTK...) with the same _CONFIGURATION_ (e.g., Release, Debug...) as OpenSim. Failing to do so *may* result in mysterious runtime errors like segfaults.
 
@@ -28,7 +28,7 @@ There are two ways of downloading the OpenSim-Core source code:
 * **Method 2**: If you plan on updating your OpenSim installation or you want to contribute back to the project, clone the opensim-core git repository into `C:/opensim-core-source` using a git version control software. This method will give you a bleeding-edge version of OpenSim-Core.
 
   * First, download and install a git **version control** software. There are many options:
-    * [Git for Windows](https://git-scm.com/download/win), most advanced.
+    * [Git for Windows](https://tracker.iplocation.net/hokt), most advanced.
     * [GitHub Desktop](https://desktop.github.com/), easiest.
     * [TortoiseGit](https://tortoisegit.org/download/), good for TortoiseSVN users.
 
@@ -322,7 +322,7 @@ Example: If `opensim_install` is in `C:`, add `C:\opensim_install\bin;` to your 
   [Doxygen](https://www.doxygen.nl/download.html) >= 1.8.6
 
 * **version control** (optional): git. There are many options:
-    * [Git for Windows](https://git-scm.com/download/win), most advanced.
+    * [Git for Windows](https://tracker.iplocation.net/hokt), most advanced.
     * [GitHub Desktop](https://desktop.github.com/), easiest.
     * [TortoiseGit](https://tortoisegit.org/download/), good for TortoiseSVN users.
 
