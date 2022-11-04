@@ -1,4 +1,8 @@
-# Build Instructions
+This page provides with Build Scripts for Windows, MacOS and Linux (Ubuntu and Debian). The scripts take care of downloading, building and installing all of the dependencies, and OpenSim Core.
+
+For each platform, you will find build instructions, a configuration section, and a troubleshooting section with solutions to the most common problems we have identified. If you find an error in the build scripts or have any problem while executing them, please, submit an [Issue](https://github.com/opensim-org/opensim-core/issues).
+
+## Table of Contents
 
 * [Windows](https://github.com/opensim-org/opensim-core/wiki/Build-Instructions#windows)
   * [Build Instructions](https://github.com/opensim-org/opensim-core/wiki/Build-Instructions#build-instructions-1)
@@ -10,11 +14,11 @@
   * [Troubleshooting](https://github.com/opensim-org/opensim-core/wiki/Build-Instructions#troubleshooting-1)
 * Mac (Upcoming)
 
-# Windows
+## Windows
 
 Note: Tested on Windows 10 and Windows 11.
 
-## Build Instructions:
+### Build Instructions:
 
 Note: Tested on Windows 10 and Windows 11.
 
@@ -26,7 +30,7 @@ Note: Tested on Windows 10 and Windows 11.
 
 3. Wait until the building process has finished.
 
-## Configuration:
+### Configuration:
 
 1. **Casadi/Tropter**:
 
@@ -42,7 +46,7 @@ Note: Tested on Windows 10 and Windows 11.
 
     * Note: The same build type should be used for opensim-core and opensim-core-dependencies to avoid mysterious errors.
 
-## Troubleshooting:
+### Troubleshooting:
 
 1. **Running scripts is disabled on the system:**
 
@@ -60,11 +64,11 @@ Note: Tested on Windows 10 and Windows 11.
 
           Set-ExecutionPpolicy Restricted -Scope CurrentUser
 
-# Linux (Ubuntu)
+## Linux (Ubuntu)
 
 Note: Tested on Ubuntu 18.04, 20.04 and 22.04, and Debian 10 and 11. These instructions should work for other distributions with some modifications (e.g., package manager, package names, etc).
 
-## Build Instructions:
+### Build Instructions:
 
 1. Download the build script from [here](https://gist.github.com/AlbertoCasasOrtiz/a391f46cbc0ed8808aca4af546810e16).
 
@@ -74,7 +78,7 @@ Note: Tested on Ubuntu 18.04, 20.04 and 22.04, and Debian 10 and 11. These instr
 
 5. Wait until the building process has finished.
 
-## Configuration:
+### Configuration:
 
 1. **Build type**:
 
@@ -103,7 +107,7 @@ Note: Tested on Ubuntu 18.04, 20.04 and 22.04, and Debian 10 and 11. These instr
     * Example: `./opensim-linux-build-script.sh -s`
 
 
-## Troubleshooting:
+### Troubleshooting:
 
 1. **Permission denied:**
 
