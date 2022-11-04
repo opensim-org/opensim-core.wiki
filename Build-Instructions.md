@@ -8,7 +8,7 @@ For each platform, you will find build instructions, a configuration section, an
   * [Build Instructions](https://github.com/opensim-org/opensim-core/wiki/Build-Instructions#build-instructions-1)
   * [Configuration](https://github.com/opensim-org/opensim-core/wiki/Build-Instructions#configuration)
   * [Troubleshooting](https://github.com/opensim-org/opensim-core/wiki/Build-Instructions#troubleshooting)
-* [Linux (Ubuntu)](https://github.com/opensim-org/opensim-core/wiki/Build-Instructions#linux-ubuntu)
+* [Linux](https://github.com/opensim-org/opensim-core/wiki/Build-Instructions#linux-ubuntu)
   * [Build Instructions](https://github.com/opensim-org/opensim-core/wiki/Build-Instructions#build-instructions-2)
   * [Configuration](https://github.com/opensim-org/opensim-core/wiki/Build-Instructions#configuration-1)
   * [Troubleshooting](https://github.com/opensim-org/opensim-core/wiki/Build-Instructions#troubleshooting-1)
@@ -64,7 +64,7 @@ Note: Tested on Windows 10 and Windows 11.
 
           Set-ExecutionPpolicy Restricted -Scope CurrentUser
 
-## Linux (Ubuntu)
+## Linux
 
 Note: Tested on Ubuntu 18.04, 20.04 and 22.04, and Debian 10 and 11. These instructions should work for other distributions with some modifications (e.g., package manager, package names, etc).
 
