@@ -1,9 +1,13 @@
-# Simple example
+In this page, we provide of an example that simulates the elbow of a simple arm, actuated by a muscle. The example is available in C++, Python and Matlab.
 
-* [C++ Code]()
-* [Python Code]()
-* [Matlab Code]()
-* [Results]()
+See the [OpenSim's C++ API Reference](https://simtk.org/api_docs/opensim/api_docs/), the [Scripting and Development](https://simtk-confluence.stanford.edu:8443/display/OpenSim/Scripting+and+Development) website, and the [Documentation](https://simtk-confluence.stanford.edu:8443/display/OpenSim/Documentation) website for more information.
+
+## Table of Contents
+
+* [C++ Code](#c)
+* [Python Code](#python)
+* [Matlab Code](#matlab)
+* [Results](#results)
 
 ## C++
 
