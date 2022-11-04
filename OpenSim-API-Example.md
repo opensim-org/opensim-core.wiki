@@ -1,4 +1,4 @@
-In this page, we provide of an example that simulates the elbow of a simple arm, actuated by a muscle. The example is available in C++, Python and Matlab.
+This page provides an example that simulates a simple arm formed by two bodies and actuated by a muscle. The example is available in C++, Python and Matlab.
 
 See the [OpenSim's C++ API Reference](https://simtk.org/api_docs/opensim/api_docs/), the [Scripting and Development](https://simtk-confluence.stanford.edu:8443/display/OpenSim/Scripting+and+Development) website, and the [Documentation](https://simtk-confluence.stanford.edu:8443/display/OpenSim/Documentation) website for more information.
 
