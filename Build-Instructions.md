@@ -2,6 +2,8 @@ This page provides with Build Scripts for Windows, MacOS and Linux (Ubuntu and D
 
 For each platform, you will find build instructions, a configuration section, and a troubleshooting section with solutions to the most common problems we have identified. If you find an error in the build scripts or have any problem while executing them, please, submit an [Issue](https://github.com/opensim-org/opensim-core/issues).
 
+**Note:** If you have any problem with the scripts, or you want to follow the old build instructions, they are in the [Build Instructions (Old Deprecated)](https://github.com/opensim-org/opensim-core/wiki/Build-Instructions-(Old-deprecated)) wiki page.
+
 ## Table of Contents
 
 * [Windows](#windows)
