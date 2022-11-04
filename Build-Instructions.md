@@ -4,15 +4,19 @@ For each platform, you will find build instructions, a configuration section, an
 
 ## Table of Contents
 
-* [Windows](https://github.com/opensim-org/opensim-core/wiki/Build-Instructions#windows)
-  * [Build Instructions](https://github.com/opensim-org/opensim-core/wiki/Build-Instructions#build-instructions-1)
-  * [Configuration](https://github.com/opensim-org/opensim-core/wiki/Build-Instructions#configuration)
-  * [Troubleshooting](https://github.com/opensim-org/opensim-core/wiki/Build-Instructions#troubleshooting)
-* [Linux](https://github.com/opensim-org/opensim-core/wiki/Build-Instructions#linux-ubuntu)
-  * [Build Instructions](https://github.com/opensim-org/opensim-core/wiki/Build-Instructions#build-instructions-2)
-  * [Configuration](https://github.com/opensim-org/opensim-core/wiki/Build-Instructions#configuration-1)
-  * [Troubleshooting](https://github.com/opensim-org/opensim-core/wiki/Build-Instructions#troubleshooting-1)
-* Mac (Upcoming)
+* [Windows](#windows)
+  * [Build Instructions](#build-instructions)
+  * [Configuration](#configuration)
+  * [Troubleshooting](#troubleshooting)
+* [Linux](#linux)
+  * [Build Instructions](#build-instructions-1)
+  * [Configuration](#configuration-1)
+  * [Troubleshooting](#troubleshooting-1)
+* [MacOS (Beta)](#macos-beta)
+  * [Build Instructions](#build-instructions-2)
+  * [Configuration](#configuration-2)
+  * [Troubleshooting](#troubleshooting-2)
+
 
 ## Windows
 
@@ -147,3 +151,50 @@ Note: Tested on Ubuntu 18.04, 20.04 and 22.04, and Debian 10 and 11. These instr
 
       * You are using more jobs when executing the build script (`-j` flag) than your system can afford. Increasing the number of jobs increases the virtual memory consumption of the build process. The solution in this case is to decrease the number of jobs. Remember that in our script, the default number of jobs is 4, so you may need to set it to a lower value.
       * You have low virtual memory (RAM) available. The solution in this case is to increase the memory of your machine (this should be easy if your are building OpenSim in a virtual machine)
+
+## MacOS (Beta)
+
+Note: Tested on MacOS 11 (Big Sur). We are still testing MacOS build scripts. Please submit an [Issue](https://github.com/opensim-org/opensim-core/issues) if you find any problem.
+
+### Build Instructions:
+
+1. Download the build script from [here](https://gist.github.com/AlbertoCasasOrtiz/ac56f095ede9094e1c58b1c1baadc89c).
+
+2. Open terminal and execute the script as follows:
+
+    `./opensim-macos-build-script.sh`
+
+5. Wait until the building process has finished.
+
+### Configuration:
+
+1. **Build type**:
+
+    * You can change the debug type by setting the `-d` flag value. The values allowed are:
+        * **Debug:** debugger symbols. No optimizations (more than 10x slower). Library names end with _d.
+        * **Release:** No debugger symbols. Optimized.
+        * **RelWithDebInfo:** Debugger symbols. Optimized. Bigger but not slower than Release. Choose this if unsure.
+        * **MinSizeRel:** Minimum size. Optimized.
+
+    * The default value is `Release`.
+
+    * Example: `./opensim-macos-build-script.sh -dRelease`
+
+2. **Number of jobs (threads) used to build**:
+
+    * You can change the number of jobs used to build by setting the `-j` flag value. The values allowed are integer numbers >=1.
+
+    * The default value is `4`.
+
+    * Example: `./opensim-macos-build-script.sh -j4`
+
+3. **Casadi/Tropter**:
+
+    * You can disable Moco build by setting the `-s` flag. This flag takes no arguments.
+
+    * Example: `./opensim-linux-build-script.sh -s`
+
+
+### Troubleshooting:
+
+- The troubleshooting section for mac is still under construction. Please, submit an [Issue](https://github.com/opensim-org/opensim-core/issues) if you find any problem.
