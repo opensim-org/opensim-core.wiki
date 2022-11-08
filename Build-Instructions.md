@@ -123,7 +123,7 @@ Note: Tested on Ubuntu 18.04, 20.04 and 22.04, and Debian 10 and 11. These instr
 
     * **Solution**: Grant execution permission to the script:
 
-          chmod 777 opensim-linux-build-script.sh
+          sudo chmod +x opensim-linux-build-script.sh
 
 2. **Failed to load libraries when executing opensim after build:**
 
@@ -200,3 +200,25 @@ Note: Tested on MacOS 11 (Big Sur). We are still testing MacOS build scripts. Pl
 ### Troubleshooting:
 
 - The troubleshooting section for mac is still under construction. Please, submit an [Issue](https://github.com/opensim-org/opensim-core/issues) if you find any problem.
+
+1. **Permission denied:**
+
+    * **Error message**:
+
+          zsh: Permission denied ./opensim-linux-build-script.sh
+
+    * **Solution**: Grant execution permission to the script:
+
+          sudo chmod +x opensim-linux-build-script.sh
+
+2. **Need sudo access on macOS:**
+
+    * **Error message**:
+
+          Need sudo access on macOS (e.g. the user <user-name> needs to be an Administrator)!
+
+    * **Solution:** Execute the following command to have `sudo` access:
+
+          sudo su -- <user-name>
+
+        Where <user-name> is the username logged in on your machine.
