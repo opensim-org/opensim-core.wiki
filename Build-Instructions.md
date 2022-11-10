@@ -160,7 +160,7 @@ Note: Tested on MacOS 11 (Big Sur). We are still testing MacOS build scripts. Pl
 
 ### Build Instructions:
 
-1. Download the build script from [here](https://gist.github.com/AlbertoCasasOrtiz/ac56f095ede9094e1c58b1c1baadc89c).
+1. Download the build script from [here](https://gist.github.com/AlbertoCasasOrtiz/25d16843669a94ea6e2ea2c7568b0342).
 
 2. Open terminal and execute the script as follows:
 
