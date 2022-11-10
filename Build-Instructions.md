@@ -32,7 +32,7 @@ Note: Tested on Windows 10 and Windows 11.
 
 2. Open Windows PowerShell as Administrator and execute the script as follows:
 
-    `& 'opensim-windows-build-script.ps1'`
+    `& 'opensim-core-windows-build-script.ps1'`
 
 3. Wait until the building process has finished.
 
@@ -64,11 +64,11 @@ Note: Tested on Windows 10 and Windows 11.
 
         In PowerShell, as Administrator, you can allow execution of scripts with the following command
 
-          Set-ExecutionPolicy Unrestricted -Scope CurrentUser
+        `Set-ExecutionPolicy Unrestricted -Scope CurrentUser`
 
         Once you are done, you can set the policy back to default (Recommended):
 
-          Set-ExecutionPpolicy Restricted -Scope CurrentUser
+        `Set-ExecutionPpolicy Restricted -Scope CurrentUser`
 
 ## Linux
 
@@ -80,7 +80,7 @@ Note: Tested on Ubuntu 18.04, 20.04 and 22.04, and Debian 10 and 11. These instr
 
 2. Open terminal and execute the script as follows:
 
-    `./opensim-linux-build-script.sh`
+    `./opensim-core-linux-build-script.sh`
 
 5. Wait until the building process has finished.
 
@@ -96,7 +96,7 @@ Note: Tested on Ubuntu 18.04, 20.04 and 22.04, and Debian 10 and 11. These instr
 
     * The default value is `Release`.
 
-    * Example: `./opensim-linux-build-script.sh -dRelease`
+    * Example: `./opensim-core-linux-build-script.sh -dRelease`
 
 2. **Number of jobs (threads) used to build**:
 
@@ -104,13 +104,13 @@ Note: Tested on Ubuntu 18.04, 20.04 and 22.04, and Debian 10 and 11. These instr
 
     * The default value is `4`.
 
-    * Example: `./opensim-linux-build-script.sh -j4`
+    * Example: `./opensim-core-linux-build-script.sh -j4`
 
 3. **Casadi/Tropter**:
 
     * You can disable Moco build by setting the `-s` flag. This flag takes no arguments.
 
-    * Example: `./opensim-linux-build-script.sh -s`
+    * Example: `./opensim-core-linux-build-script.sh -s`
 
 
 ### Troubleshooting:
@@ -119,35 +119,31 @@ Note: Tested on Ubuntu 18.04, 20.04 and 22.04, and Debian 10 and 11. These instr
 
     * **Error message**:
 
-          bash: ./opensim-linux-build-script.sh: Permission denied
+        `bash: ./opensim-core-linux-build-script.sh: Permission denied`
 
     * **Solution**: Grant execution permission to the script:
 
-          sudo chmod +x opensim-linux-build-script.sh
+        `sudo chmod +x opensim-core-linux-build-script.sh`
 
 2. **Failed to load libraries when executing opensim after build:**
+    * **Error message**: `~/opensim-core/sdk/lib/libosimJavaJNI.so: libadolc.so.2: cannot open shared object file: No such file or directory.`
 
-    * **Error message**:
-
-          /opt/opensim-gui/sdk/lib/libosimJavaJNI.so: libadolc.so.2: cannot open shared object file: No such file or directory.
-
-    * **Solution**:
-
-          export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:~/opensim-workspace/opensim-core-dependencies-install/simbody/lib
+    * **Solution**: `export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:~/opensim-workspace/opensim-core-dependencies-install/simbody/lib`
 
 3. **Build process is consuming more virtual memory than available**:
 
     * **Error message**: The error message can be different depending of your OS. Here are examples of error messages in Ubuntu an Debian.
 
-            killed: signal terminated program cc1plus
-            virtual memory exhausted: Cannot allocate memory
+         `killed: signal terminated program cc1plus
+         virtual memory exhausted: Cannot allocate memory`
 
         Additionally, you can confirm that the error is caused by the build process consuming too much virtual memory by executing the following command:
 
-            `sudo dmesg | grep cc1plus`.
+        `sudo dmesg | grep cc1plus`.
+
         The following line should appear (among others):
 
-            Out of memory: Killed process <process-number> (cc1plus)...
+        `Out of memory: Killed process <process-number> (cc1plus)...`
 
     * **Solution**: The most probable scenarios when this error appears are:
 
@@ -164,7 +160,7 @@ Note: Tested on MacOS 11 (Big Sur). We are still testing MacOS build scripts. Pl
 
 2. Open terminal and execute the script as follows:
 
-    `./opensim-macos-build-script.sh`
+    `./opensim-core-macos-build-script.sh`
 
 5. Wait until the building process has finished.
 
@@ -180,7 +176,7 @@ Note: Tested on MacOS 11 (Big Sur). We are still testing MacOS build scripts. Pl
 
     * The default value is `Release`.
 
-    * Example: `./opensim-macos-build-script.sh -dRelease`
+    * Example: `./opensim-core-macos-build-script.sh -dRelease`
 
 2. **Number of jobs (threads) used to build**:
 
@@ -188,13 +184,13 @@ Note: Tested on MacOS 11 (Big Sur). We are still testing MacOS build scripts. Pl
 
     * The default value is `4`.
 
-    * Example: `./opensim-macos-build-script.sh -j4`
+    * Example: `./opensim-core-macos-build-script.sh -j4`
 
 3. **Casadi/Tropter**:
 
     * You can disable Moco build by setting the `-s` flag. This flag takes no arguments.
 
-    * Example: `./opensim-linux-build-script.sh -s`
+    * Example: `./opensim-core-macos-build-script.sh -s`
 
 
 ### Troubleshooting:
@@ -205,20 +201,20 @@ Note: Tested on MacOS 11 (Big Sur). We are still testing MacOS build scripts. Pl
 
     * **Error message**:
 
-          zsh: Permission denied ./opensim-linux-build-script.sh
+        `zsh: Permission denied ./opensim-core-macos-build-script.sh`
 
     * **Solution**: Grant execution permission to the script:
 
-          sudo chmod +x opensim-linux-build-script.sh
+        `sudo chmod +x opensim-core-macos-build-script.sh`
 
 2. **Need sudo access on macOS:**
 
     * **Error message**:
 
-          Need sudo access on macOS (e.g. the user <user-name> needs to be an Administrator)!
+        `Need sudo access on macOS (e.g. the user <user-name> needs to be an Administrator)!`
 
     * **Solution:** Execute the following command to have `sudo` access:
 
-          sudo su -- <user-name>
+        `sudo su -- <user-name>`
 
-        Where <user-name> is the username logged in on your machine.
+        Where `<user-name>` is the username logged in on your machine.
