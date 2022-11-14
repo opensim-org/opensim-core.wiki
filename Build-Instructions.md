@@ -131,8 +131,9 @@ Note: Tested on Ubuntu 18.04, 20.04 and 22.04, and Debian 10 and 11. These instr
 
     * **Error message**: The error message can be different depending of your OS. Here are examples of error messages in Ubuntu an Debian.
 
-         `killed: signal terminated program cc1plus
-         virtual memory exhausted: Cannot allocate memory`
+         `killed: signal terminated program cc1plus`
+
+         `virtual memory exhausted: Cannot allocate memory`
 
         Additionally, you can confirm that the error is caused by the build process consuming too much virtual memory by executing the following command:
 
