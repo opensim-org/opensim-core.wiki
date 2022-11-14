@@ -75,7 +75,7 @@ Note: Tested on Ubuntu 18.04, 20.04 and 22.04, and Debian 10 and 11. These instr
 
 1. Download the build script from [here](https://gist.github.com/AlbertoCasasOrtiz/a391f46cbc0ed8808aca4af546810e16).
 
-2. Open terminal and execute the script as follows:
+2. Open the terminal and execute the script as follows:
 
     `./opensim-core-linux-build-script.sh`
 
@@ -129,7 +129,7 @@ Note: Tested on Ubuntu 18.04, 20.04 and 22.04, and Debian 10 and 11. These instr
 
 3. **Build process is consuming more virtual memory than available**:
 
-    * **Error message**: The error message can be different depending of your OS. Here are examples of error messages in Ubuntu an Debian.
+    * **Error message**: The error message can be different depending of your OS. Here are examples of error messages in Ubuntu and Debian.
 
          `killed: signal terminated program cc1plus`
 
@@ -145,8 +145,8 @@ Note: Tested on Ubuntu 18.04, 20.04 and 22.04, and Debian 10 and 11. These instr
 
     * **Solution**: The most probable scenarios when this error appears are:
 
-      * You are using more jobs when executing the build script (`-j` flag) than your system can afford. Increasing the number of jobs increases the virtual memory consumption of the build process. The solution in this case is to decrease the number of jobs. Remember that in our script, the default number of jobs is 4, so you may need to set it to a lower value.
-      * You have low virtual memory (RAM) available. The solution in this case is to increase the memory of your machine (this should be easy if your are building OpenSim in a virtual machine)
+      * You are using more jobs when executing the build script (`-j` flag) than your system can afford. Increasing the number of jobs increases the virtual memory consumption of the build process. The solution, in this case, is to decrease the number of jobs. Remember that the default number of jobs in our script is 4, so you may need to set it to a lower value.
+      * You have low virtual memory (RAM) available. The solution, in this case, is to increase the memory of your machine (this should be easy if your are building OpenSim in a virtual machine)
 
 4. **After installing OpenSim Core, opesim-cmd cannot not found**:
 
@@ -168,7 +168,7 @@ Note: Tested on MacOS 11 (Big Sur). These instructions should work for other Mac
 
 1. Download the build script from [here](https://gist.github.com/AlbertoCasasOrtiz/25d16843669a94ea6e2ea2c7568b0342).
 
-2. Open terminal and execute the script as follows:
+2. Open the terminal and execute the script as follows:
 
     `./opensim-core-macos-build-script.sh`
 
