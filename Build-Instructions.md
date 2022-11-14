@@ -1,6 +1,6 @@
-This page provides with Build Scripts for Windows, MacOS and Linux (Ubuntu and Debian). The scripts take care of downloading, building and installing all of the dependencies, and OpenSim Core.
+This page provides with Build Scripts for Windows, MacOS and Linux (Ubuntu and Debian). The scripts take care of downloading, building and installing OpenSim Core and all of its dependencies.
 
-For each platform, you will find build instructions, a configuration section, and a troubleshooting section with solutions to the most common problems we have identified. If you find an error in the build scripts or have any problem while executing them, please, submit an [Issue](https://github.com/opensim-org/opensim-core/issues).
+For each platform you will find: build instructions, a configuration section, and a troubleshooting section with solutions to the most common problems we have identified. If you find an error in the build scripts or have any problem while executing them that is not addressed in the troubleshooting sections, please submit an [Issue](https://github.com/opensim-org/opensim-core/issues).
 
 **Note:** If you have any problem with the scripts, or you want to follow the old build instructions, they are in the [Build Instructions (Old Deprecated)](https://github.com/opensim-org/opensim-core/wiki/Build-Instructions-(Old-deprecated)) wiki page.
 
