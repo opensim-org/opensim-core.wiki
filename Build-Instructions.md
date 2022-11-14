@@ -19,14 +19,11 @@ For each platform you will find: build instructions, a configuration section, an
   * [Configuration](#configuration-2)
   * [Troubleshooting](#troubleshooting-2)
 
-
 ## Windows
 
-Note: Tested on Windows 10 and Windows 11.
+Note: Tested on Windows 10 and Windows 11. These instructions should work for other versions with some modifications (e.g., package manager, package names, etc).
 
 ### Build Instructions:
-
-Note: Tested on Windows 10 and Windows 11.
 
 1. Download the build script from [here](https://gist.github.com/AlbertoCasasOrtiz/9ce33c82173f1ff273de0987d34bc3f9).
 
