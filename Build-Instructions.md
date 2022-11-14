@@ -14,7 +14,7 @@ For each platform, you will find build instructions, a configuration section, an
   * [Build Instructions](#build-instructions-1)
   * [Configuration](#configuration-1)
   * [Troubleshooting](#troubleshooting-1)
-* [MacOS (Beta)](#macos-beta)
+* [MacOS](#macos)
   * [Build Instructions](#build-instructions-2)
   * [Configuration](#configuration-2)
   * [Troubleshooting](#troubleshooting-2)
@@ -150,9 +150,9 @@ Note: Tested on Ubuntu 18.04, 20.04 and 22.04, and Debian 10 and 11. These instr
       * You are using more jobs when executing the build script (`-j` flag) than your system can afford. Increasing the number of jobs increases the virtual memory consumption of the build process. The solution in this case is to decrease the number of jobs. Remember that in our script, the default number of jobs is 4, so you may need to set it to a lower value.
       * You have low virtual memory (RAM) available. The solution in this case is to increase the memory of your machine (this should be easy if your are building OpenSim in a virtual machine)
 
-## MacOS (Beta)
+## MacOS
 
-Note: Tested on MacOS 11 (Big Sur). We are still testing MacOS build scripts. Please submit an [Issue](https://github.com/opensim-org/opensim-core/issues) if you find any problem.
+Note: Tested on MacOS 11 (Big Sur). These instructions should work for other Mac versions with some modifications (e.g., package names, etc).
 
 ### Build Instructions:
 
@@ -195,8 +195,6 @@ Note: Tested on MacOS 11 (Big Sur). We are still testing MacOS build scripts. Pl
 
 ### Troubleshooting:
 
-- The troubleshooting section for mac is still under construction. Please, submit an [Issue](https://github.com/opensim-org/opensim-core/issues) if you find any problem.
-
 1. **Permission denied:**
 
     * **Error message**:
@@ -218,3 +216,15 @@ Note: Tested on MacOS 11 (Big Sur). We are still testing MacOS build scripts. Pl
         `sudo su -- <user-name>`
 
         Where `<user-name>` is the username logged in on your machine.
+
+3. **After installing OpenSim Core, opesim-cmd cannot not found**:
+
+    * **Error message**:
+
+        `opensim-cmd: command not found.`
+
+    * **Solution:** opensim-cmd is not in path, you have to execute the following commands.:
+
+         `echo 'export PATH=~/opensim-core/bin:$PATH' >> ~/.bashrc`
+
+         `source ~/.bashrc`
