@@ -396,7 +396,7 @@ state = manager.integrate(5.0);
 
 The three segments of code (C++, MATLAB, Python) produce the following animation:
 
-![OpenSim Double Pendulum Muscle](https://github.com/opensim-org/opensim-core/raw/main/doc/images/opensim_double_pendulum_muscle.gif)
+![OpenSim Double Pendulum Muscle](https://github.com/opensim-org/opensim-core/tree/main/doc/images/opensim_double_pendulum_muscle.gif)
 
 and prints the following information to the console:
 ```
