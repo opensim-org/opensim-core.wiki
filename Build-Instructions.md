@@ -141,7 +141,6 @@ Note: Tested on Ubuntu 18.04, 20.04 and 22.04, and Debian 10 and 11. These instr
 
     * Example: `./opensim-core-linux-build-script.sh -cmain`
 
-
 ### Troubleshooting:
 
 1. **Permission denied:**
@@ -220,6 +219,8 @@ Note: Tested on MacOS 11 (Big Sur). These instructions should work for other Mac
 
     * Example: `./opensim-core-macos-build-script.sh -dRelease`
 
+    * Note: The same build type should be used for opensim-core and opensim-core-dependencies to avoid mysterious errors.
+
 2. **Number of jobs (threads) used to build**:
 
     * You can change the number of jobs used to build by setting the `-j` flag value. The values allowed are integer numbers >=1.
@@ -241,7 +242,6 @@ Note: Tested on MacOS 11 (Big Sur). These instructions should work for other Mac
     * The default value is `main`.
 
     * Example: `./opensim-core-macos-build-script.sh -cmain`
-
 
 ### Troubleshooting:
 
