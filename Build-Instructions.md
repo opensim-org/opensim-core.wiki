@@ -179,17 +179,27 @@ Note: Tested on Ubuntu 18.04, 20.04 and 22.04, and Debian 10 and 11. These instr
       * You are using more jobs when executing the build script (`-j` flag) than your system can afford. Increasing the number of jobs increases the virtual memory consumption of the build process. The solution, in this case, is to decrease the number of jobs. Remember that the default number of jobs in our script is 4, so you may need to set it to a lower value.
       * You have low virtual memory (RAM) available. The solution, in this case, is to increase the memory of your machine (this should be easy if your are building OpenSim in a virtual machine)
 
-4. **After installing OpenSim Core, opensim-cmd cannot be found**:
+4. **After installing OpenSim Core, `opensim-cmd` cannot be found**:
 
     * **Error message**:
 
         `opensim-cmd: command not found.`
 
-    * **Solution:** opensim-cmd is not in path, you have to execute the following commands.:
+    * **Solution:** opensim-cmd is not in path, you have to execute the following commands:
 
          `echo 'export PATH=~/opensim-core/bin:$PATH' >> ~/.bashrc`
 
          `source ~/.bashrc`
+
+4. **After installing OpenSim Core, `libopenblas.so.0` cannot be found**:
+
+    * **Error message**:
+
+        `./opensim-cmd: error while loading shared libraries: libopenblas.so.0: cannot open shared object file: No such file or directory`
+
+    * **Solution:** We do not distribute low level libraries like this, these need to be installed outside in standard system locations. In the case of this library, you can install it with:
+
+        `sudo apt install libopenblas-base`
 
 ## MacOS
 
