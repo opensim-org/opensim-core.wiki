@@ -25,7 +25,7 @@ Note: Tested on Windows 10 and Windows 11. These instructions should work for ot
 
 ### Build Instructions:
 
-1. Download the build script from [here](https://gist.github.com/AlbertoCasasOrtiz/9ce33c82173f1ff273de0987d34bc3f9).
+1. Download the build script from [here](https://github.com/opensim-org/opensim-core/blob/main/scripts/build/opensim-core-windows-build-script.ps1).
 
 2. Open Windows PowerShell as Administrator and execute the script as follows:
 
@@ -95,7 +95,7 @@ Note: Tested on Ubuntu 18.04, 20.04 and 22.04, and Debian 10 and 11. These instr
 
 ### Build Instructions:
 
-1. Download the build script from [here](https://gist.github.com/AlbertoCasasOrtiz/a391f46cbc0ed8808aca4af546810e16).
+1. Download the build script from [here](https://github.com/opensim-org/opensim-core/blob/main/scripts/build/opensim-core-linux-build-script.sh).
 
 2. Open the terminal and execute the script as follows:
 
@@ -207,7 +207,7 @@ Note: Tested on MacOS 11 (Big Sur). These instructions should work for other Mac
 
 ### Build Instructions:
 
-1. Download the build script from [here](https://gist.github.com/AlbertoCasasOrtiz/25d16843669a94ea6e2ea2c7568b0342).
+1. Download the build script from [here](https://github.com/opensim-org/opensim-core/blob/main/scripts/build/opensim-core-macos-build-script.sh).
 
 2. Open the terminal and execute the script as follows:
 
