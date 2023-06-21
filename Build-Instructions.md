@@ -191,15 +191,23 @@ Note: Tested on Ubuntu 18.04, 20.04 and 22.04, and Debian 10 and 11. These instr
 
          `source ~/.bashrc`
 
-4. **After installing OpenSim Core, `libopenblas.so.0` cannot be found**:
+5. **After installing OpenSim Core, `libopenblas.so.0` cannot be found**:
 
     * **Error message**:
 
-        `./opensim-cmd: error while loading shared libraries: libopenblas.so.0: cannot open shared object file: No such file or directory`
+         `./opensim-cmd: error while loading shared libraries: libopenblas.so.0: cannot open shared object file: No such file or directory`
 
     * **Solution:** We do not distribute low level libraries like this, these need to be installed outside in standard system locations. In the case of this library, you can install it with:
 
         `sudo apt install libopenblas-base`
+
+5. **<user> is not in the sudoers file.  This incident will be reported.**:
+
+    * **Error message**:
+
+        `<user> is not in the sudoers file.  This incident will be reported. Installation of dependencies using apt-get failed.`
+
+    * **Solution:** You have to install opensim using a user with privileges. You can also try adding your user to sudoers following the instructions in [this link](https://stackoverflow.com/a/47807036)k.
 
 ## MacOS
 
