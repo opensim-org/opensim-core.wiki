@@ -87,7 +87,7 @@ Note: Tested on Windows 10 and Windows 11. These instructions should work for ot
 
         Once you are done, you can set the policy back to default (Recommended):
 
-        `Set-ExecutionPpolicy Restricted -Scope CurrentUser`
+        `Set-ExecutionPolicy Restricted -Scope CurrentUser`
 
 ## Linux
 
